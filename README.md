@@ -2,7 +2,7 @@
 
 INVOES is a web-based invoice generator application built with Next.js 13, TypeScript, React, and the Shadcn UI library. It provides an easy way to create and manage professional invoices.
 
-![INVOES Website image](/public/assets/img/INVOES-web-app.png)
+![INVOES Website image](/public/assets/img/invoify-web-app.png)
 
 ## Table of Contents
 
